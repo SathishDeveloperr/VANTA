@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VANTA — The 1,200 hp Electric Hypercar</title>
+<meta name="description" content="VANTA. 1,200 horsepower. 520 miles of range. Painted with the absence of light.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="loader" class="loader">
+  <div class="loader__word">VANTA</div>
+  <div class="loader__track"><div id="loaderFill" class="loader__fill"></div></div>
+  <div id="loaderPct" class="loader__pct">0%</div>
+</div>
+
+<nav class="nav">
+  <a class="nav__logo" href="#top">VANTA</a>
+  <div class="nav__meta">EV&#8209;01&ensp;//&ensp;HYPER&nbsp;GT</div>
+  <a href="#reserve" class="nav__cta" data-scrollto>RESERVE</a>
+</nav>
+
+<div id="hud" class="hud" aria-hidden="true">
+  <div class="hud__label">VELOCITY</div>
+  <div class="hud__value"><span id="hudMph">000</span><span class="hud__unit">MPH</span></div>
+  <div class="hud__bar"><div id="hudBarFill" class="hud__barfill"></div></div>
+  <div class="hud__sub" id="hudMode">STANDBY</div>
+</div>
+
+<main id="top">
+
+  <!-- ACT I : REVEAL → THE RUN → THE CANYON -->
+  <section id="act1" class="act act--drive">
+    <div class="act__stage">
+      <canvas id="canvas1" class="act__canvas"></canvas>
+      <div class="act__vignette"></div>
+
+      <div class="ov ov--hero" id="ovHero">
+        <h1 class="hero__word">VANTA</h1>
+        <p class="hero__tag">The 1,200&#8209;horsepower electric hypercar.<br>Painted with the absence of light.</p>
+        <div class="hero__cue"><span class="hero__cueline"></span>SCROLL TO IGNITE</div>
+      </div>
+
+      <div class="ov ov--stats" id="ovStats">
+        <div class="stats__kicker">// THE RUN — WHITE SANDS, 05:41</div>
+        <div class="stats__grid">
+          <div class="stat">
+            <div class="stat__num"><span class="stat__val" data-count="1.9" data-decimals="1">0.0</span><span class="stat__unit">s</span></div>
+            <div class="stat__label">0–60 MPH</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num"><span class="stat__val" data-count="1200" data-group="1">0</span><span class="stat__unit">hp</span></div>
+            <div class="stat__label">TRI-MOTOR OUTPUT</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num"><span class="stat__val" data-count="520">0</span><span class="stat__unit">mi</span></div>
+            <div class="stat__label">RANGE</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ov ov--canyon" id="ovCanyon">
+        <h2 class="canyon__word">CARVED<br>BY AIR</h2>
+        <p class="canyon__tag">Two thousand hours in the wind tunnel,<br>read at 180&nbsp;mph between red rock walls.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESIGN -->
+  <section id="design" class="design">
+    <header class="design__head">
+      <div class="design__kicker">// 02 — DESIGN</div>
+      <h2 class="design__title">DESIGNED<br>IN THE DARK</h2>
+    </header>
+    <div class="design__cards">
+      <figure class="dcard" data-speed="0.06">
+        <div class="dcard__imgwrap"><img src="assets/stills/macro-lightbar.png" alt="Macro of the VANTA cyan light-bar" loading="lazy"></div>
+        <figcaption>
+          <div class="dcard__idx">01 / SIGNATURE</div>
+          <p>One unbroken line of light. No headlights. No grille. No apology.</p>
+        </figcaption>
+      </figure>
+      <figure class="dcard" data-speed="0.12">
+        <div class="dcard__imgwrap"><img src="assets/stills/macro-wheel.png" alt="Macro of the VANTA wheel and carbon splitter" loading="lazy"></div>
+        <figcaption>
+          <div class="dcard__idx">02 / BODY IN FLOW</div>
+          <p>Carbon shaped by wind, dusted with the desert it just crossed.</p>
+        </figcaption>
+      </figure>
+      <figure class="dcard" data-speed="0.02">
+        <div class="dcard__imgwrap"><img src="assets/stills/macro-tail.png" alt="Macro of the VANTA taillight blade" loading="lazy"></div>
+        <figcaption>
+          <div class="dcard__idx">03 / AFTERGLOW</div>
+          <p>A single cyan blade. The last thing the night sees.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ACT II : NIGHT MODE -->
+  <section id="act2" class="act act--night">
+    <div class="act__stage">
+      <canvas id="canvas2" class="act__canvas"></canvas>
+      <div class="act__vignette act__vignette--night"></div>
+      <div class="ov ov--night" id="ovNight">
+        <div class="night__kicker">// 03 — AFTER DARK</div>
+        <h2 class="night__word">NIGHT<br>MODE</h2>
+        <p class="night__tag">Flip the world off. 1.2 megawatts under starlight —<br>the only geometry left is drawn in light.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIGURATOR TEASER -->
+  <section id="config" class="config">
+    <header class="config__head">
+      <div class="config__kicker">// 04 — CONFIGURATOR</div>
+      <h2 class="config__title">CHOOSE<br>YOUR SHADOW</h2>
+    </header>
+    <div class="config__viewer">
+      <img class="config__img is-active" id="paintImgObsidian" src="assets/stills/config-obsidian.png" alt="VANTA in Obsidian">
+      <img class="config__img" id="paintImgGhost" src="assets/stills/config-ghost.png" alt="VANTA in Ghost" loading="lazy">
+      <img class="config__img" id="paintImgOxide" src="assets/stills/config-oxide.png" alt="VANTA in Oxide" loading="lazy">
+    </div>
+    <div class="config__ui">
+      <div class="config__swatches">
+        <button class="swatch is-active" data-paint="obsidian" style="--sw:#0b0b0e" aria-label="Obsidian paint"></button>
+        <button class="swatch" data-paint="ghost" style="--sw:#e2e6e9" aria-label="Ghost paint"></button>
+        <button class="swatch" data-paint="oxide" style="--sw:#6f1212" aria-label="Oxide paint"></button>
+      </div>
+      <div class="config__meta">
+        <div class="config__paintname" id="paintName">OBSIDIAN</div>
+        <div class="config__paintdesc" id="paintDesc">The absence of light, in paint form.</div>
+      </div>
+      <div class="config__price">FROM <span>$2,400,000</span></div>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section id="reserve" class="reserve">
+    <h2 class="reserve__word">THE DARK<br>IS WAITING</h2>
+    <p class="reserve__tag">Production limited to 299 units. Deliveries begin 2028.</p>
+    <button class="reserve__btn" id="reserveBtn">
+      <span class="reserve__btnlabel">RESERVE — $1,000 DEPOSIT</span>
+    </button>
+    <p class="reserve__fine">Fully refundable. VANTA is a concept marque — specifications subject to physics.</p>
+  </section>
+
+  <footer class="footer">
+    <div>VANTA MOTORS © 2026 — A FICTIONAL MARQUE</div>
+    <div>FOOTAGE: SEEDANCE 2.0 · HIGGSFIELD</div>
+  </footer>
+
+</main>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
